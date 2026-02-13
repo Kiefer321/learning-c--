@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/dev/learning c++/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLEW_STATIC @CMakeFiles/OpenGLApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\OpenGLApp.dir\\src\\main.cpp.obj -c \"C:\\dev\\learning c++\\src\\main.cpp\"",
+  "file": "C:/dev/learning c++/src/main.cpp",
+  "output": "CMakeFiles/OpenGLApp.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/dev/learning c++/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLEW_STATIC @CMakeFiles/OpenGLApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\OpenGLApp.dir\\src\\Mesh.cpp.obj -c \"C:\\dev\\learning c++\\src\\Mesh.cpp\"",
+  "file": "C:/dev/learning c++/src/Mesh.cpp",
+  "output": "CMakeFiles/OpenGLApp.dir/src/Mesh.cpp.obj"
+},
+{
+  "directory": "C:/dev/learning c++/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLEW_STATIC @CMakeFiles/OpenGLApp.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\OpenGLApp.dir\\src\\Camera.cpp.obj -c \"C:\\dev\\learning c++\\src\\Camera.cpp\"",
+  "file": "C:/dev/learning c++/src/Camera.cpp",
+  "output": "CMakeFiles/OpenGLApp.dir/src/Camera.cpp.obj"
+}
+]
